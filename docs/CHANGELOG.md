@@ -7,3 +7,7 @@ All notable changes are documented here.
 - fix: handle DNF laps in multi-driver comparison mode
 
 
+### 2022-01-17
+- docs: update installation steps for Windows users
+
+
