@@ -15,3 +15,7 @@ All notable changes are documented here.
 - refactor: split large render function into focused helpers
 
 
+### 2022-01-27
+- feat: add CSV export for aligned telemetry channels
+
+
