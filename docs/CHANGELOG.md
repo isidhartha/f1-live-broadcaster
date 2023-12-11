@@ -19,3 +19,7 @@ All notable changes are documented here.
 - feat: add CSV export for aligned telemetry channels
 
 
+### 2022-01-28
+- fix: correct sector boundary detection for specific circuits
+
+
