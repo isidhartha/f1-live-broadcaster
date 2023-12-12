@@ -23,3 +23,7 @@ All notable changes are documented here.
 - fix: correct sector boundary detection for specific circuits
 
 
+### 2022-01-28
+- feat: implement batch circuit map export for all drivers
+
+
