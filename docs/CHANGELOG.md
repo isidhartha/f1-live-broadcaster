@@ -31,3 +31,7 @@ All notable changes are documented here.
 - refactor: separate visualization from data processing logic
 
 
+### 2022-02-02
+- refactor: replace manual loop with pandas apply in parser
+
+
