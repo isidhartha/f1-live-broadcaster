@@ -35,3 +35,7 @@ All notable changes are documented here.
 - refactor: replace manual loop with pandas apply in parser
 
 
+### 2022-02-05
+- refactor: rename ambiguous variables in lap parser module
+
+
