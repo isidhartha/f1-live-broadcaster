@@ -39,3 +39,7 @@ All notable changes are documented here.
 - refactor: rename ambiguous variables in lap parser module
 
 
+### 2022-02-09
+- feat: add gap-to-leader streaming in milliseconds
+
+
