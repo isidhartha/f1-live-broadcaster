@@ -47,3 +47,7 @@ All notable changes are documented here.
 - fix: fix incorrect lap count when VSC period is active
 
 
+### 2022-02-21
+- style: fix line length violations in visualizer module
+
+
