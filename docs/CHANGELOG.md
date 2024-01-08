@@ -51,3 +51,7 @@ All notable changes are documented here.
 - style: fix line length violations in visualizer module
 
 
+### 2022-02-22
+- refactor: separate visualization from data processing logic
+
+
