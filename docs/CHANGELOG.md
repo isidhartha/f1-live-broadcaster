@@ -55,3 +55,7 @@ All notable changes are documented here.
 - refactor: separate visualization from data processing logic
 
 
+### 2022-02-25
+- docs: add circuit map colour legend documentation
+
+
