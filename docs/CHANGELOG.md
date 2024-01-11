@@ -59,3 +59,7 @@ All notable changes are documented here.
 - docs: add circuit map colour legend documentation
 
 
+### 2022-03-01
+- feat: implement multi-client WebSocket fan-out server
+
+
