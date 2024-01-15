@@ -67,3 +67,7 @@ All notable changes are documented here.
 - feat: implement driver pace heatmap by lap
 
 
+### 2022-03-07
+- test: add integration test with cached 2023 session data
+
+
