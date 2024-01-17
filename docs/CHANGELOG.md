@@ -75,3 +75,7 @@ All notable changes are documented here.
 - style: format all source files with black
 
 
+### 2022-03-14
+- test: add unit tests for lap time parser
+
+
