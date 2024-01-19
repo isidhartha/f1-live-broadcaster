@@ -79,3 +79,7 @@ All notable changes are documented here.
 - test: add unit tests for lap time parser
 
 
+### 2022-03-16
+- feat: add automatic reconnection for dropped clients
+
+
