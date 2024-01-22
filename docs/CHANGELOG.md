@@ -83,3 +83,7 @@ All notable changes are documented here.
 - feat: add automatic reconnection for dropped clients
 
 
+### 2022-03-18
+- style: format all source files with black
+
+
