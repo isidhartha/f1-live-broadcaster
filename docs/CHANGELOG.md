@@ -87,3 +87,7 @@ All notable changes are documented here.
 - style: format all source files with black
 
 
+### 2022-03-20
+- feat: implement DRS zone detection from car data channels
+
+
