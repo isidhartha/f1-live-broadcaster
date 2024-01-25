@@ -91,3 +91,7 @@ All notable changes are documented here.
 - feat: implement DRS zone detection from car data channels
 
 
+### 2022-03-21
+- feat: implement batch circuit map export for all drivers
+
+
