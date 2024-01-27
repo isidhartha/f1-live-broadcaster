@@ -95,3 +95,7 @@ All notable changes are documented here.
 - feat: implement batch circuit map export for all drivers
 
 
+### 2022-03-25
+- docs: add circuit map colour legend documentation
+
+
