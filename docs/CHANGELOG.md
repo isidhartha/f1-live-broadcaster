@@ -107,3 +107,7 @@ All notable changes are documented here.
 - feat: add compound strategy timeline for full race
 
 
+### 2022-03-29
+- fix: correct DRS detection for Monaco street circuit
+
+
