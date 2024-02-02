@@ -111,3 +111,7 @@ All notable changes are documented here.
 - fix: correct DRS detection for Monaco street circuit
 
 
+### 2022-03-29
+- perf: reduce peak memory in multi-driver comparison
+
+
