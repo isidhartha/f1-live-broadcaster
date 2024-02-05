@@ -115,3 +115,7 @@ All notable changes are documented here.
 - perf: reduce peak memory in multi-driver comparison
 
 
+### 2022-03-30
+- docs: document WebSocket message schema in docs/API.md
+
+
