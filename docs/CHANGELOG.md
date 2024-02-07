@@ -119,3 +119,7 @@ All notable changes are documented here.
 - docs: document WebSocket message schema in docs/API.md
 
 
+### 2022-03-31
+- feat: add automatic reconnection for dropped clients
+
+
