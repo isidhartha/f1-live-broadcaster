@@ -123,3 +123,7 @@ All notable changes are documented here.
 - feat: add automatic reconnection for dropped clients
 
 
+### 2022-04-10
+- fix: correct lap time parsing for sector 3 edge case
+
+
