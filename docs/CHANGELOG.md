@@ -127,3 +127,7 @@ All notable changes are documented here.
 - fix: correct lap time parsing for sector 3 edge case
 
 
+### 2022-04-15
+- test: add unit tests for lap time parser
+
+
