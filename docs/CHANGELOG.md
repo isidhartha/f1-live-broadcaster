@@ -135,3 +135,7 @@ All notable changes are documented here.
 - feat: implement session selection via interactive prompt
 
 
+### 2022-04-18
+- fix: correct sector boundary detection for specific circuits
+
+
