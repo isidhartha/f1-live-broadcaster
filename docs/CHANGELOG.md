@@ -139,3 +139,7 @@ All notable changes are documented here.
 - fix: correct sector boundary detection for specific circuits
 
 
+### 2022-04-21
+- feat: implement live WebSocket broadcast for session data
+
+
