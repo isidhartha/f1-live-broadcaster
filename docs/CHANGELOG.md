@@ -143,3 +143,7 @@ All notable changes are documented here.
 - feat: implement live WebSocket broadcast for session data
 
 
+### 2022-04-22
+- chore: update FastF1 dependency to 3.3.x
+
+
