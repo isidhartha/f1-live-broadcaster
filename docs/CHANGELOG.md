@@ -151,3 +151,7 @@ All notable changes are documented here.
 - feat: implement tyre compound colour coding on traces
 
 
+### 2022-04-28
+- fix: resolve NaN values in telemetry alignment step
+
+
