@@ -155,3 +155,7 @@ All notable changes are documented here.
 - fix: resolve NaN values in telemetry alignment step
 
 
+### 2022-05-04
+- feat: implement session selection via interactive prompt
+
+
