@@ -159,3 +159,7 @@ All notable changes are documented here.
 - feat: implement session selection via interactive prompt
 
 
+### 2022-05-08
+- docs: document all telemetry column definitions and units
+
+
