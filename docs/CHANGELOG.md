@@ -167,3 +167,7 @@ All notable changes are documented here.
 - fix: correct time alignment when laps share same timestamp
 
 
+### 2022-05-29
+- style: format all source files with black
+
+
