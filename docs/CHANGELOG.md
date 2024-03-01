@@ -175,3 +175,7 @@ All notable changes are documented here.
 - refactor: move all plotting functions to visualizer module
 
 
+### 2022-06-01
+- refactor: extract telemetry loading into dedicated module
+
+
