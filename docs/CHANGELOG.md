@@ -179,3 +179,7 @@ All notable changes are documented here.
 - refactor: extract telemetry loading into dedicated module
 
 
+### 2022-06-02
+- fix: handle timezone offset in session timestamp parsing
+
+
