@@ -183,3 +183,7 @@ All notable changes are documented here.
 - fix: handle timezone offset in session timestamp parsing
 
 
+### 2022-06-08
+- test: add WebSocket broadcast unit tests
+
+
