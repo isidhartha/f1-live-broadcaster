@@ -195,3 +195,7 @@ All notable changes are documented here.
 - fix: fix interpolation edge case at lap start boundary
 
 
+### 2022-06-14
+- refactor: extract all constants to config module
+
+
