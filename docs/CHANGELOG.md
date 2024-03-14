@@ -199,3 +199,7 @@ All notable changes are documented here.
 - refactor: extract all constants to config module
 
 
+### 2022-06-17
+- fix: correct sector boundary detection for specific circuits
+
+
