@@ -215,3 +215,7 @@ All notable changes are documented here.
 - feat: implement lap telemetry parser for speed and throttle channels
 
 
+### 2022-06-28
+- feat: implement session selection via interactive prompt
+
+
