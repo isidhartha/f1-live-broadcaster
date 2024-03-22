@@ -219,3 +219,7 @@ All notable changes are documented here.
 - feat: implement session selection via interactive prompt
 
 
+### 2022-06-29
+- chore: pin pandas version for dtype compatibility
+
+
