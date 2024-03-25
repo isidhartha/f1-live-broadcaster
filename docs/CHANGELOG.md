@@ -223,3 +223,7 @@ All notable changes are documented here.
 - chore: pin pandas version for dtype compatibility
 
 
+### 2022-06-29
+- feat: implement lap telemetry parser for speed and throttle channels
+
+
