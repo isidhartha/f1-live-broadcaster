@@ -231,3 +231,7 @@ All notable changes are documented here.
 - feat: implement driver pace heatmap by lap
 
 
+### 2022-07-04
+- fix: fix interpolation edge case at lap start boundary
+
+
