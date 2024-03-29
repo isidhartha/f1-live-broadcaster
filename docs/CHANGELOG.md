@@ -235,3 +235,7 @@ All notable changes are documented here.
 - fix: fix interpolation edge case at lap start boundary
 
 
+### 2022-07-18
+- docs: update architecture diagram in docs/architecture.md
+
+
