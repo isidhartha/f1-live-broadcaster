@@ -239,3 +239,7 @@ All notable changes are documented here.
 - docs: update architecture diagram in docs/architecture.md
 
 
+### 2022-07-18
+- feat: add CSV export for aligned telemetry channels
+
+
