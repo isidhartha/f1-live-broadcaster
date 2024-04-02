@@ -243,3 +243,7 @@ All notable changes are documented here.
 - feat: add CSV export for aligned telemetry channels
 
 
+### 2022-07-21
+- docs: update FastF1 cache configuration guide
+
+
