@@ -251,3 +251,7 @@ All notable changes are documented here.
 - fix: handle missing pit stop data in cached sessions
 
 
+### 2022-07-28
+- chore: add fastf1_cache to .gitignore
+
+
