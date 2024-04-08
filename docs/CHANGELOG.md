@@ -255,3 +255,7 @@ All notable changes are documented here.
 - chore: add fastf1_cache to .gitignore
 
 
+### 2022-08-01
+- feat: implement batch circuit map export for all drivers
+
+
