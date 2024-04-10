@@ -259,3 +259,7 @@ All notable changes are documented here.
 - feat: implement batch circuit map export for all drivers
 
 
+### 2022-08-06
+- feat: implement interpolated distance axis for alignment
+
+
