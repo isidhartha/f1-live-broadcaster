@@ -263,3 +263,7 @@ All notable changes are documented here.
 - feat: implement interpolated distance axis for alignment
 
 
+### 2022-08-08
+- feat: add race position changes chart over full distance
+
+
