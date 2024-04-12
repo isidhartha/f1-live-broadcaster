@@ -267,3 +267,7 @@ All notable changes are documented here.
 - feat: add race position changes chart over full distance
 
 
+### 2022-08-11
+- feat: implement session selection via interactive prompt
+
+
