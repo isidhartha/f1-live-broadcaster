@@ -271,3 +271,7 @@ All notable changes are documented here.
 - feat: implement session selection via interactive prompt
 
 
+### 2022-08-18
+- docs: update architecture diagram in docs/architecture.md
+
+
