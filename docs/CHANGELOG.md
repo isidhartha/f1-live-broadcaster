@@ -275,3 +275,7 @@ All notable changes are documented here.
 - docs: update architecture diagram in docs/architecture.md
 
 
+### 2022-08-19
+- feat: add lap time delta chart between selected drivers
+
+
