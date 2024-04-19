@@ -279,3 +279,7 @@ All notable changes are documented here.
 - feat: add lap time delta chart between selected drivers
 
 
+### 2022-08-21
+- refactor: consolidate session loading into utility class
+
+
