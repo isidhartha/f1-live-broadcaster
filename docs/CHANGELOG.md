@@ -283,3 +283,7 @@ All notable changes are documented here.
 - refactor: consolidate session loading into utility class
 
 
+### 2022-08-25
+- refactor: rename ambiguous variables in lap parser module
+
+
