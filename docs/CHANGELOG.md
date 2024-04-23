@@ -287,3 +287,7 @@ All notable changes are documented here.
 - refactor: rename ambiguous variables in lap parser module
 
 
+### 2022-08-26
+- feat: add configurable FastF1 cache dir via environment
+
+
