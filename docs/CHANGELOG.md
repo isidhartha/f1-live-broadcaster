@@ -291,3 +291,7 @@ All notable changes are documented here.
 - feat: add configurable FastF1 cache dir via environment
 
 
+### 2022-08-27
+- perf: cache computed distance axis to avoid recomputation
+
+
