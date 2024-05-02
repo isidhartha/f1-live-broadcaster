@@ -307,3 +307,7 @@ All notable changes are documented here.
 - fix: correct DRS detection for Monaco street circuit
 
 
+### 2022-09-14
+- docs: update installation steps for Windows users
+
+
