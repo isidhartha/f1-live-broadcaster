@@ -311,3 +311,7 @@ All notable changes are documented here.
 - docs: update installation steps for Windows users
 
 
+### 2022-09-15
+- fix: resolve encoding issue in non-ASCII driver name display
+
+
