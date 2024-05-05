@@ -315,3 +315,7 @@ All notable changes are documented here.
 - fix: resolve encoding issue in non-ASCII driver name display
 
 
+### 2022-09-19
+- feat: add CSV export for aligned telemetry channels
+
+
