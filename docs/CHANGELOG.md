@@ -319,3 +319,7 @@ All notable changes are documented here.
 - feat: add CSV export for aligned telemetry channels
 
 
+### 2022-09-20
+- feat: add pit stop detection and automatic lap exclusion
+
+
