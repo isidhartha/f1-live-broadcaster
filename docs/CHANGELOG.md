@@ -323,3 +323,7 @@ All notable changes are documented here.
 - feat: add pit stop detection and automatic lap exclusion
 
 
+### 2022-09-22
+- refactor: split large render function into focused helpers
+
+
