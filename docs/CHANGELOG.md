@@ -327,3 +327,7 @@ All notable changes are documented here.
 - refactor: split large render function into focused helpers
 
 
+### 2022-09-26
+- perf: cache computed distance axis to avoid recomputation
+
+
