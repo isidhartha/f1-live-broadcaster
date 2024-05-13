@@ -331,3 +331,7 @@ All notable changes are documented here.
 - perf: cache computed distance axis to avoid recomputation
 
 
+### 2022-09-26
+- perf: use numpy vectorisation in telemetry alignment
+
+
