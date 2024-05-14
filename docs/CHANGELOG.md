@@ -335,3 +335,7 @@ All notable changes are documented here.
 - perf: use numpy vectorisation in telemetry alignment
 
 
+### 2022-09-26
+- feat: add pit stop detection and automatic lap exclusion
+
+
