@@ -339,3 +339,7 @@ All notable changes are documented here.
 - feat: add pit stop detection and automatic lap exclusion
 
 
+### 2022-09-27
+- feat: add FastF1 session loader with local cache support
+
+
