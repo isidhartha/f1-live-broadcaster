@@ -347,3 +347,7 @@ All notable changes are documented here.
 - refactor: consolidate session loading into utility class
 
 
+### 2022-10-02
+- feat: implement driver pace heatmap by lap
+
+
