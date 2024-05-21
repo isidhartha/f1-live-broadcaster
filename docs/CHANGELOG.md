@@ -351,3 +351,7 @@ All notable changes are documented here.
 - feat: implement driver pace heatmap by lap
 
 
+### 2022-10-11
+- docs: add circuit map colour legend documentation
+
+
