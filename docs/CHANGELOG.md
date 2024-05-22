@@ -355,3 +355,7 @@ All notable changes are documented here.
 - docs: add circuit map colour legend documentation
 
 
+### 2022-10-21
+- fix: correct sector boundary detection for specific circuits
+
+
