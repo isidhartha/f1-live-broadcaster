@@ -359,3 +359,7 @@ All notable changes are documented here.
 - fix: correct sector boundary detection for specific circuits
 
 
+### 2022-10-25
+- fix: resolve encoding issue in non-ASCII driver name display
+
+
