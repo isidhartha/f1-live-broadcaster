@@ -367,3 +367,7 @@ All notable changes are documented here.
 - docs: document WebSocket message schema in docs/API.md
 
 
+### 2022-10-29
+- feat: implement sector time breakdown visualization panel
+
+
