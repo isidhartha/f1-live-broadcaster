@@ -371,3 +371,7 @@ All notable changes are documented here.
 - feat: implement sector time breakdown visualization panel
 
 
+### 2022-10-30
+- feat: implement circuit map with racing line overlay
+
+
