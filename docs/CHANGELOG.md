@@ -375,3 +375,7 @@ All notable changes are documented here.
 - feat: implement circuit map with racing line overlay
 
 
+### 2022-10-31
+- feat: implement interpolated distance axis for alignment
+
+
