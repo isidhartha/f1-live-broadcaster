@@ -379,3 +379,7 @@ All notable changes are documented here.
 - feat: implement interpolated distance axis for alignment
 
 
+### 2022-11-01
+- refactor: extract circuit map renderer to separate class
+
+
