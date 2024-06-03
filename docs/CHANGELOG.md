@@ -383,3 +383,7 @@ All notable changes are documented here.
 - refactor: extract circuit map renderer to separate class
 
 
+### 2022-11-03
+- refactor: consolidate session loading into utility class
+
+
