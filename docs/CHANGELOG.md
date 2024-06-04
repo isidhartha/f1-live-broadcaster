@@ -387,3 +387,7 @@ All notable changes are documented here.
 - refactor: consolidate session loading into utility class
 
 
+### 2022-11-08
+- feat: add FastF1 session loader with local cache support
+
+
