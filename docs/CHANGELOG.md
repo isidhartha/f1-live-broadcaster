@@ -391,3 +391,7 @@ All notable changes are documented here.
 - feat: add FastF1 session loader with local cache support
 
 
+### 2022-11-09
+- feat: add fastest lap highlight across all drivers
+
+
