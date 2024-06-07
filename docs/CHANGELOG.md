@@ -395,3 +395,7 @@ All notable changes are documented here.
 - feat: add fastest lap highlight across all drivers
 
 
+### 2022-11-18
+- feat: add lap time delta chart between selected drivers
+
+
