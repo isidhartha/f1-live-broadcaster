@@ -399,3 +399,7 @@ All notable changes are documented here.
 - feat: add lap time delta chart between selected drivers
 
 
+### 2022-11-22
+- test: add unit tests for lap time parser
+
+
