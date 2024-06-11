@@ -403,3 +403,7 @@ All notable changes are documented here.
 - test: add unit tests for lap time parser
 
 
+### 2022-11-26
+- feat: implement brake pressure overlay on lap comparison
+
+
