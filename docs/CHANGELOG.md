@@ -407,3 +407,7 @@ All notable changes are documented here.
 - feat: implement brake pressure overlay on lap comparison
 
 
+### 2022-11-28
+- refactor: extract circuit map renderer to separate class
+
+
