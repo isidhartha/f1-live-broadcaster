@@ -411,3 +411,7 @@ All notable changes are documented here.
 - refactor: extract circuit map renderer to separate class
 
 
+### 2022-12-06
+- feat: implement live WebSocket broadcast for session data
+
+
