@@ -415,3 +415,7 @@ All notable changes are documented here.
 - feat: implement live WebSocket broadcast for session data
 
 
+### 2022-12-07
+- fix: handle FastF1 API rate limit with backoff
+
+
