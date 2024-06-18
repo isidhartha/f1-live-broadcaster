@@ -419,3 +419,7 @@ All notable changes are documented here.
 - fix: handle FastF1 API rate limit with backoff
 
 
+### 2022-12-08
+- test: add regression test for DNF lap exclusion logic
+
+
