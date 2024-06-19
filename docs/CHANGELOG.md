@@ -423,3 +423,7 @@ All notable changes are documented here.
 - test: add regression test for DNF lap exclusion logic
 
 
+### 2022-12-13
+- feat: implement weather condition overlay on race charts
+
+
