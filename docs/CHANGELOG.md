@@ -427,3 +427,7 @@ All notable changes are documented here.
 - feat: implement weather condition overlay on race charts
 
 
+### 2022-12-16
+- feat: add gear trace visualization alongside speed profile
+
+
