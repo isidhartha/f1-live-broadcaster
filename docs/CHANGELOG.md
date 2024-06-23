@@ -431,3 +431,7 @@ All notable changes are documented here.
 - feat: add gear trace visualization alongside speed profile
 
 
+### 2022-12-27
+- test: add tests for telemetry alignment edge cases
+
+
