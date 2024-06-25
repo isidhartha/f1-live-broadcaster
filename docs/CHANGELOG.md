@@ -435,3 +435,7 @@ All notable changes are documented here.
 - test: add tests for telemetry alignment edge cases
 
 
+### 2022-12-28
+- docs: add lap comparison usage examples to README
+
+
