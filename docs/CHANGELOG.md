@@ -443,3 +443,7 @@ All notable changes are documented here.
 - feat: implement batch circuit map export for all drivers
 
 
+### 2023-01-10
+- fix: fix matplotlib display on headless CI environments
+
+
