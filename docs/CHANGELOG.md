@@ -447,3 +447,7 @@ All notable changes are documented here.
 - fix: fix matplotlib display on headless CI environments
 
 
+### 2023-01-11
+- docs: add circuit map colour legend documentation
+
+
