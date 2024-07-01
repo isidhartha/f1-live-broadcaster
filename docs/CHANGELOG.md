@@ -451,3 +451,7 @@ All notable changes are documented here.
 - docs: add circuit map colour legend documentation
 
 
+### 2023-01-12
+- test: add unit tests for lap time parser
+
+
