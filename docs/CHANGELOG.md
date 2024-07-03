@@ -455,3 +455,7 @@ All notable changes are documented here.
 - test: add unit tests for lap time parser
 
 
+### 2023-01-16
+- perf: cache computed distance axis to avoid recomputation
+
+
