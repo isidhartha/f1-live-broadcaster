@@ -467,3 +467,7 @@ All notable changes are documented here.
 - docs: add circuit map colour legend documentation
 
 
+### 2023-01-26
+- test: add integration test with cached 2023 session data
+
+
