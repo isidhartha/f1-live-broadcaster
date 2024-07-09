@@ -471,3 +471,7 @@ All notable changes are documented here.
 - test: add integration test with cached 2023 session data
 
 
+### 2023-02-14
+- fix: handle missing pit stop data in cached sessions
+
+
