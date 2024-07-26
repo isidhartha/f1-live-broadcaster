@@ -475,3 +475,7 @@ All notable changes are documented here.
 - fix: handle missing pit stop data in cached sessions
 
 
+### 2023-02-15
+- docs: add circuit map colour legend documentation
+
+
