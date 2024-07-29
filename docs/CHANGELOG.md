@@ -479,3 +479,7 @@ All notable changes are documented here.
 - docs: add circuit map colour legend documentation
 
 
+### 2023-02-16
+- chore: pin pandas version for dtype compatibility
+
+
