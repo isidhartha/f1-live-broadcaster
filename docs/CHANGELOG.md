@@ -483,3 +483,7 @@ All notable changes are documented here.
 - chore: pin pandas version for dtype compatibility
 
 
+### 2023-02-16
+- feat: implement weather condition overlay on race charts
+
+
