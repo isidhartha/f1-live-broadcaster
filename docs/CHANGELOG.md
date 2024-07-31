@@ -487,3 +487,7 @@ All notable changes are documented here.
 - feat: implement weather condition overlay on race charts
 
 
+### 2023-02-18
+- fix: fix incorrect lap count when VSC period is active
+
+
