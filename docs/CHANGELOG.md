@@ -491,3 +491,7 @@ All notable changes are documented here.
 - fix: fix incorrect lap count when VSC period is active
 
 
+### 2023-02-21
+- feat: add pit stop detection and automatic lap exclusion
+
+
