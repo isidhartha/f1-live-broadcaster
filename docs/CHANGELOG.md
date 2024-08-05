@@ -495,3 +495,7 @@ All notable changes are documented here.
 - feat: add pit stop detection and automatic lap exclusion
 
 
+### 2023-02-21
+- feat: add race position changes chart over full distance
+
+
