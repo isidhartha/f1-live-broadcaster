@@ -503,3 +503,7 @@ All notable changes are documented here.
 - feat: add gap-to-leader streaming in milliseconds
 
 
+### 2023-02-24
+- feat: implement lap telemetry parser for speed and throttle channels
+
+
