@@ -507,3 +507,7 @@ All notable changes are documented here.
 - feat: implement lap telemetry parser for speed and throttle channels
 
 
+### 2023-03-06
+- feat: implement synthetic lap data fallback for CI
+
+
