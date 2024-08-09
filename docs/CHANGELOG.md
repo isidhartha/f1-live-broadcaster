@@ -511,3 +511,7 @@ All notable changes are documented here.
 - feat: implement synthetic lap data fallback for CI
 
 
+### 2023-03-08
+- chore: update FastF1 dependency to 3.3.x
+
+
