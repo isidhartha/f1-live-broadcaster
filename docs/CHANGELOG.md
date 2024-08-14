@@ -519,3 +519,7 @@ All notable changes are documented here.
 - chore: pin pandas version for dtype compatibility
 
 
+### 2023-03-12
+- feat: add gear trace visualization alongside speed profile
+
+
