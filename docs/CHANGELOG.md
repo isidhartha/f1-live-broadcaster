@@ -523,3 +523,7 @@ All notable changes are documented here.
 - feat: add gear trace visualization alongside speed profile
 
 
+### 2023-03-12
+- fix: resolve NaN values in telemetry alignment step
+
+
