@@ -531,3 +531,7 @@ All notable changes are documented here.
 - docs: update installation steps for Windows users
 
 
+### 2023-03-16
+- chore: update FastF1 dependency to 3.3.x
+
+
