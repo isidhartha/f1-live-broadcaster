@@ -535,3 +535,7 @@ All notable changes are documented here.
 - chore: update FastF1 dependency to 3.3.x
 
 
+### 2023-03-21
+- fix: correct tyre compound mapping for 2022 season codes
+
+
