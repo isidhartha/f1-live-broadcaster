@@ -539,3 +539,7 @@ All notable changes are documented here.
 - fix: correct tyre compound mapping for 2022 season codes
 
 
+### 2023-03-21
+- fix: correct sector boundary detection for specific circuits
+
+
