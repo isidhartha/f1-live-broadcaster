@@ -543,3 +543,7 @@ All notable changes are documented here.
 - fix: correct sector boundary detection for specific circuits
 
 
+### 2023-04-05
+- fix: fix interpolation edge case at lap start boundary
+
+
