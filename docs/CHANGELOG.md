@@ -547,3 +547,7 @@ All notable changes are documented here.
 - fix: fix interpolation edge case at lap start boundary
 
 
+### 2023-04-07
+- feat: implement DRS zone detection from car data channels
+
+
