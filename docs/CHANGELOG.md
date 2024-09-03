@@ -551,3 +551,7 @@ All notable changes are documented here.
 - feat: implement DRS zone detection from car data channels
 
 
+### 2023-04-12
+- fix: fix matplotlib display on headless CI environments
+
+
