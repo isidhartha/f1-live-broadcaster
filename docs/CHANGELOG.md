@@ -555,3 +555,7 @@ All notable changes are documented here.
 - fix: fix matplotlib display on headless CI environments
 
 
+### 2023-04-14
+- chore: add fastf1_cache to .gitignore
+
+
