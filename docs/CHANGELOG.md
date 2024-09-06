@@ -559,3 +559,7 @@ All notable changes are documented here.
 - chore: add fastf1_cache to .gitignore
 
 
+### 2023-04-14
+- fix: resolve NaN values in telemetry alignment step
+
+
