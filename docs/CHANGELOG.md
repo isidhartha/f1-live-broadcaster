@@ -563,3 +563,7 @@ All notable changes are documented here.
 - fix: resolve NaN values in telemetry alignment step
 
 
+### 2023-04-19
+- fix: handle missing telemetry for early 2022 season races
+
+
