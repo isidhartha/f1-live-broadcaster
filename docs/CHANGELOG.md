@@ -567,3 +567,7 @@ All notable changes are documented here.
 - fix: handle missing telemetry for early 2022 season races
 
 
+### 2023-04-26
+- refactor: extract telemetry loading into dedicated module
+
+
