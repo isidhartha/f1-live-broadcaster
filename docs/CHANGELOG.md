@@ -571,3 +571,7 @@ All notable changes are documented here.
 - refactor: extract telemetry loading into dedicated module
 
 
+### 2023-05-10
+- fix: correct lap time parsing for sector 3 edge case
+
+
