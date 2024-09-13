@@ -575,3 +575,7 @@ All notable changes are documented here.
 - fix: correct lap time parsing for sector 3 edge case
 
 
+### 2023-05-11
+- feat: implement sector time breakdown visualization panel
+
+
