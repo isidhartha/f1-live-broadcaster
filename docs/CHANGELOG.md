@@ -579,3 +579,7 @@ All notable changes are documented here.
 - feat: implement sector time breakdown visualization panel
 
 
+### 2023-05-29
+- feat: add gap-to-leader streaming in milliseconds
+
+
