@@ -583,3 +583,7 @@ All notable changes are documented here.
 - feat: add gap-to-leader streaming in milliseconds
 
 
+### 2023-05-30
+- fix: correct sector boundary detection for specific circuits
+
+
