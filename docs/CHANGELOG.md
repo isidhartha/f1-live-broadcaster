@@ -587,3 +587,7 @@ All notable changes are documented here.
 - fix: correct sector boundary detection for specific circuits
 
 
+### 2023-06-03
+- docs: add lap comparison usage examples to README
+
+
