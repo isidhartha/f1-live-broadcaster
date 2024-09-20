@@ -591,3 +591,7 @@ All notable changes are documented here.
 - docs: add lap comparison usage examples to README
 
 
+### 2023-06-10
+- fix: handle missing pit stop data in cached sessions
+
+
