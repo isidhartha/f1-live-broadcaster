@@ -595,3 +595,7 @@ All notable changes are documented here.
 - fix: handle missing pit stop data in cached sessions
 
 
+### 2023-06-12
+- test: add tests for telemetry alignment edge cases
+
+
