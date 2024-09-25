@@ -599,3 +599,7 @@ All notable changes are documented here.
 - test: add tests for telemetry alignment edge cases
 
 
+### 2023-06-19
+- refactor: replace manual loop with pandas apply in parser
+
+
