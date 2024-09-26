@@ -603,3 +603,7 @@ All notable changes are documented here.
 - refactor: replace manual loop with pandas apply in parser
 
 
+### 2023-06-22
+- feat: add configurable FastF1 cache dir via environment
+
+
