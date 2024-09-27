@@ -607,3 +607,7 @@ All notable changes are documented here.
 - feat: add configurable FastF1 cache dir via environment
 
 
+### 2023-06-28
+- feat: add multi-driver telemetry comparison overlay
+
+
