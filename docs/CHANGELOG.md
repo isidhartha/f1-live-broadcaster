@@ -615,3 +615,7 @@ All notable changes are documented here.
 - feat: implement brake pressure overlay on lap comparison
 
 
+### 2023-07-08
+- fix: handle missing telemetry for early 2022 season races
+
+
