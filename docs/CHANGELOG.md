@@ -619,3 +619,7 @@ All notable changes are documented here.
 - fix: handle missing telemetry for early 2022 season races
 
 
+### 2023-07-13
+- docs: update FastF1 cache configuration guide
+
+
