@@ -623,3 +623,7 @@ All notable changes are documented here.
 - docs: update FastF1 cache configuration guide
 
 
+### 2023-07-18
+- feat: add compound strategy timeline for full race
+
+
