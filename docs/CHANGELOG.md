@@ -627,3 +627,7 @@ All notable changes are documented here.
 - feat: add compound strategy timeline for full race
 
 
+### 2023-07-19
+- docs: add troubleshooting section for headless display
+
+
