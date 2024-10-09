@@ -631,3 +631,7 @@ All notable changes are documented here.
 - docs: add troubleshooting section for headless display
 
 
+### 2023-07-21
+- refactor: rename ambiguous variables in lap parser module
+
+
