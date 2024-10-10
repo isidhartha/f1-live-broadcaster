@@ -635,3 +635,7 @@ All notable changes are documented here.
 - refactor: rename ambiguous variables in lap parser module
 
 
+### 2023-07-24
+- test: add unit tests for lap time parser
+
+
