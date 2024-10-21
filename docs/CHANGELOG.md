@@ -639,3 +639,7 @@ All notable changes are documented here.
 - test: add unit tests for lap time parser
 
 
+### 2023-07-26
+- feat: implement circuit map with racing line overlay
+
+
