@@ -643,3 +643,7 @@ All notable changes are documented here.
 - feat: implement circuit map with racing line overlay
 
 
+### 2023-07-28
+- fix: handle DNF laps in multi-driver comparison mode
+
+
