@@ -647,3 +647,7 @@ All notable changes are documented here.
 - fix: handle DNF laps in multi-driver comparison mode
 
 
+### 2023-07-28
+- refactor: move all plotting functions to visualizer module
+
+
