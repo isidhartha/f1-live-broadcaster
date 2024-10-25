@@ -651,3 +651,7 @@ All notable changes are documented here.
 - refactor: move all plotting functions to visualizer module
 
 
+### 2023-08-02
+- feat: add race position changes chart over full distance
+
+
