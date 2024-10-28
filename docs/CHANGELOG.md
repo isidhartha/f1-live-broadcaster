@@ -655,3 +655,7 @@ All notable changes are documented here.
 - feat: add race position changes chart over full distance
 
 
+### 2023-08-10
+- feat: add rich terminal UI with live leaderboard display
+
+
