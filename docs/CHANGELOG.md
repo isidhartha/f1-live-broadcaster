@@ -659,3 +659,7 @@ All notable changes are documented here.
 - feat: add rich terminal UI with live leaderboard display
 
 
+### 2023-08-16
+- feat: implement live WebSocket broadcast for session data
+
+
