@@ -663,3 +663,7 @@ All notable changes are documented here.
 - feat: implement live WebSocket broadcast for session data
 
 
+### 2023-08-29
+- feat: implement interpolated distance axis for alignment
+
+
