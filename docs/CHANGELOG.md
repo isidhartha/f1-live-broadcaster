@@ -667,3 +667,7 @@ All notable changes are documented here.
 - feat: implement interpolated distance axis for alignment
 
 
+### 2023-08-30
+- test: add tests for telemetry alignment edge cases
+
+
