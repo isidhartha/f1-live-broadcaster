@@ -671,3 +671,7 @@ All notable changes are documented here.
 - test: add tests for telemetry alignment edge cases
 
 
+### 2023-08-31
+- fix: resolve crash when selected driver has zero valid laps
+
+
