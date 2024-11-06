@@ -675,3 +675,7 @@ All notable changes are documented here.
 - fix: resolve crash when selected driver has zero valid laps
 
 
+### 2023-08-31
+- feat: implement DRS zone detection from car data channels
+
+
