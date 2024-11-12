@@ -683,3 +683,7 @@ All notable changes are documented here.
 - feat: add fastest lap highlight across all drivers
 
 
+### 2023-09-07
+- docs: document all telemetry column definitions and units
+
+
