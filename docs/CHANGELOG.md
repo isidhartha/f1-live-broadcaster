@@ -695,3 +695,7 @@ All notable changes are documented here.
 - feat: implement batch circuit map export for all drivers
 
 
+### 2023-09-26
+- docs: add troubleshooting section for headless display
+
+
