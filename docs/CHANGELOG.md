@@ -699,3 +699,7 @@ All notable changes are documented here.
 - docs: add troubleshooting section for headless display
 
 
+### 2023-09-27
+- refactor: consolidate session loading into utility class
+
+
