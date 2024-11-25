@@ -707,3 +707,7 @@ All notable changes are documented here.
 - refactor: simplify telemetry alignment with vectorised ops
 
 
+### 2023-09-29
+- refactor: replace manual loop with pandas apply in parser
+
+
