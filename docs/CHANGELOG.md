@@ -715,3 +715,7 @@ All notable changes are documented here.
 - feat: add session selector for race qualifying and practice
 
 
+### 2023-10-05
+- fix: fix interpolation edge case at lap start boundary
+
+
