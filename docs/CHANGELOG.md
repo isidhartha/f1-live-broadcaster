@@ -723,3 +723,7 @@ All notable changes are documented here.
 - feat: add configurable FastF1 cache dir via environment
 
 
+### 2023-10-29
+- fix: resolve NaN values in telemetry alignment step
+
+
