@@ -727,3 +727,7 @@ All notable changes are documented here.
 - fix: resolve NaN values in telemetry alignment step
 
 
+### 2023-10-31
+- fix: correct DRS detection for Monaco street circuit
+
+
