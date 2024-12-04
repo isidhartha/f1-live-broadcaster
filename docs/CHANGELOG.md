@@ -731,3 +731,7 @@ All notable changes are documented here.
 - fix: correct DRS detection for Monaco street circuit
 
 
+### 2023-11-04
+- style: format all source files with black
+
+
