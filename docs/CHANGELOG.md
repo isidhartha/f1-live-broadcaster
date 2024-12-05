@@ -735,3 +735,7 @@ All notable changes are documented here.
 - style: format all source files with black
 
 
+### 2023-11-06
+- fix: handle missing telemetry for early 2022 season races
+
+
