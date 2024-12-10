@@ -743,3 +743,7 @@ All notable changes are documented here.
 - docs: document WebSocket message schema in docs/API.md
 
 
+### 2023-11-17
+- feat: implement tyre compound colour coding on traces
+
+
