@@ -747,3 +747,7 @@ All notable changes are documented here.
 - feat: implement tyre compound colour coding on traces
 
 
+### 2023-11-17
+- feat: add gap-to-leader streaming in milliseconds
+
+
