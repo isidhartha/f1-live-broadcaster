@@ -751,3 +751,7 @@ All notable changes are documented here.
 - feat: add gap-to-leader streaming in milliseconds
 
 
+### 2023-11-18
+- fix: fix incorrect lap count when VSC period is active
+
+
