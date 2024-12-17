@@ -759,3 +759,7 @@ All notable changes are documented here.
 - perf: use numpy vectorisation in telemetry alignment
 
 
+### 2023-11-27
+- refactor: separate visualization from data processing logic
+
+
