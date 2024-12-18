@@ -763,3 +763,7 @@ All notable changes are documented here.
 - refactor: separate visualization from data processing logic
 
 
+### 2023-11-30
+- feat: implement brake pressure overlay on lap comparison
+
+
