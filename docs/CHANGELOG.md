@@ -775,3 +775,7 @@ All notable changes are documented here.
 - refactor: simplify telemetry alignment with vectorised ops
 
 
+### 2023-12-05
+- chore: add fastf1_cache to .gitignore
+
+
