@@ -779,3 +779,7 @@ All notable changes are documented here.
 - chore: add fastf1_cache to .gitignore
 
 
+### 2023-12-05
+- fix: handle DNF laps in multi-driver comparison mode
+
+
