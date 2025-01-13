@@ -783,3 +783,7 @@ All notable changes are documented here.
 - fix: handle DNF laps in multi-driver comparison mode
 
 
+### 2023-12-11
+- feat: add race position changes chart over full distance
+
+
