@@ -787,3 +787,7 @@ All notable changes are documented here.
 - feat: add race position changes chart over full distance
 
 
+### 2023-12-14
+- fix: resolve NaN values in telemetry alignment step
+
+
