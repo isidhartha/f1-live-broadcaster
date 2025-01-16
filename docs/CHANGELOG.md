@@ -791,3 +791,7 @@ All notable changes are documented here.
 - fix: resolve NaN values in telemetry alignment step
 
 
+### 2023-12-14
+- refactor: replace manual loop with pandas apply in parser
+
+
