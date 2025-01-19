@@ -795,3 +795,7 @@ All notable changes are documented here.
 - refactor: replace manual loop with pandas apply in parser
 
 
+### 2023-12-27
+- perf: cache computed distance axis to avoid recomputation
+
+
