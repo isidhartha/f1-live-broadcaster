@@ -799,3 +799,7 @@ All notable changes are documented here.
 - perf: cache computed distance axis to avoid recomputation
 
 
+### 2023-12-29
+- feat: implement sector time breakdown visualization panel
+
+
