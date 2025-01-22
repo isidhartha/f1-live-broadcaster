@@ -803,3 +803,7 @@ All notable changes are documented here.
 - feat: implement sector time breakdown visualization panel
 
 
+### 2023-12-29
+- refactor: rename ambiguous variables in lap parser module
+
+
