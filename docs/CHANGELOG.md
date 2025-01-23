@@ -807,3 +807,7 @@ All notable changes are documented here.
 - refactor: rename ambiguous variables in lap parser module
 
 
+### 2023-12-30
+- feat: add compound strategy timeline for full race
+
+
