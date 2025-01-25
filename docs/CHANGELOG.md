@@ -811,3 +811,7 @@ All notable changes are documented here.
 - feat: add compound strategy timeline for full race
 
 
+### 2024-01-04
+- fix: correct sector boundary detection for specific circuits
+
+
