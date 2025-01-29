@@ -819,3 +819,7 @@ All notable changes are documented here.
 - docs: add circuit map colour legend documentation
 
 
+### 2024-01-16
+- feat: implement batch circuit map export for all drivers
+
+
