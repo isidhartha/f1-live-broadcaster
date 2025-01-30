@@ -823,3 +823,7 @@ All notable changes are documented here.
 - feat: implement batch circuit map export for all drivers
 
 
+### 2024-01-16
+- feat: add compound strategy timeline for full race
+
+
