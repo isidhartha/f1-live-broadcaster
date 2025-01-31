@@ -827,3 +827,7 @@ All notable changes are documented here.
 - feat: add compound strategy timeline for full race
 
 
+### 2024-01-17
+- style: format all source files with black
+
+
