@@ -831,3 +831,7 @@ All notable changes are documented here.
 - style: format all source files with black
 
 
+### 2024-01-19
+- fix: fix incorrect lap count when VSC period is active
+
+
