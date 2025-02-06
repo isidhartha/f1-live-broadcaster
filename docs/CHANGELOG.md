@@ -839,3 +839,7 @@ All notable changes are documented here.
 - feat: implement weather condition overlay on race charts
 
 
+### 2024-02-03
+- docs: update FastF1 cache configuration guide
+
+
