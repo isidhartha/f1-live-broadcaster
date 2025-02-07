@@ -843,3 +843,7 @@ All notable changes are documented here.
 - docs: update FastF1 cache configuration guide
 
 
+### 2024-02-04
+- refactor: extract all constants to config module
+
+
