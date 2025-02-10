@@ -847,3 +847,7 @@ All notable changes are documented here.
 - refactor: extract all constants to config module
 
 
+### 2024-02-06
+- feat: implement synthetic lap data fallback for CI
+
+
