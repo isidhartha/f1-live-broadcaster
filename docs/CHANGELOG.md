@@ -851,3 +851,7 @@ All notable changes are documented here.
 - feat: implement synthetic lap data fallback for CI
 
 
+### 2024-02-06
+- refactor: consolidate session loading into utility class
+
+
