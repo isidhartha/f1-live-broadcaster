@@ -855,3 +855,7 @@ All notable changes are documented here.
 - refactor: consolidate session loading into utility class
 
 
+### 2024-02-06
+- docs: add lap comparison usage examples to README
+
+
