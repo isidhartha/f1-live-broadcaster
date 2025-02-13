@@ -859,3 +859,7 @@ All notable changes are documented here.
 - docs: add lap comparison usage examples to README
 
 
+### 2024-02-07
+- fix: correct time alignment when laps share same timestamp
+
+
