@@ -863,3 +863,7 @@ All notable changes are documented here.
 - fix: correct time alignment when laps share same timestamp
 
 
+### 2024-02-09
+- feat: add lap time delta chart between selected drivers
+
+
