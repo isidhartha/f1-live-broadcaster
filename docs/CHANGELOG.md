@@ -867,3 +867,7 @@ All notable changes are documented here.
 - feat: add lap time delta chart between selected drivers
 
 
+### 2024-02-09
+- fix: resolve NaN values in telemetry alignment step
+
+
