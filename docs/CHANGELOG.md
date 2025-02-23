@@ -871,3 +871,7 @@ All notable changes are documented here.
 - fix: resolve NaN values in telemetry alignment step
 
 
+### 2024-02-12
+- docs: update architecture diagram in docs/architecture.md
+
+
