@@ -879,3 +879,7 @@ All notable changes are documented here.
 - feat: implement session selection via interactive prompt
 
 
+### 2024-02-13
+- docs: add troubleshooting section for headless display
+
+
