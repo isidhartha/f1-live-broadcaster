@@ -883,3 +883,7 @@ All notable changes are documented here.
 - docs: add troubleshooting section for headless display
 
 
+### 2024-02-15
+- refactor: replace manual loop with pandas apply in parser
+
+
