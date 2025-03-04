@@ -887,3 +887,7 @@ All notable changes are documented here.
 - refactor: replace manual loop with pandas apply in parser
 
 
+### 2024-02-19
+- fix: correct DRS detection for Monaco street circuit
+
+
