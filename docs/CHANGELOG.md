@@ -891,3 +891,7 @@ All notable changes are documented here.
 - fix: correct DRS detection for Monaco street circuit
 
 
+### 2024-02-20
+- fix: handle timezone offset in session timestamp parsing
+
+
