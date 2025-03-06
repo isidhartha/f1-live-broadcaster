@@ -895,3 +895,7 @@ All notable changes are documented here.
 - fix: handle timezone offset in session timestamp parsing
 
 
+### 2024-03-06
+- test: add regression test for DNF lap exclusion logic
+
+
