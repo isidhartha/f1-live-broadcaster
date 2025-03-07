@@ -899,3 +899,7 @@ All notable changes are documented here.
 - test: add regression test for DNF lap exclusion logic
 
 
+### 2024-03-07
+- docs: document WebSocket message schema in docs/API.md
+
+
