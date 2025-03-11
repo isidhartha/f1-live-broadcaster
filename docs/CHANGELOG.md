@@ -903,3 +903,7 @@ All notable changes are documented here.
 - docs: document WebSocket message schema in docs/API.md
 
 
+### 2024-03-10
+- fix: correct time alignment when laps share same timestamp
+
+
