@@ -907,3 +907,7 @@ All notable changes are documented here.
 - fix: correct time alignment when laps share same timestamp
 
 
+### 2024-03-13
+- test: add tests for telemetry alignment edge cases
+
+
