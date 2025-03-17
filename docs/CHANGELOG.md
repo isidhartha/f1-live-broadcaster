@@ -915,3 +915,7 @@ All notable changes are documented here.
 - fix: resolve crash when selected driver has zero valid laps
 
 
+### 2024-03-19
+- chore: add pre-commit hooks for black and ruff
+
+
