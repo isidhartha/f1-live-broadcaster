@@ -919,3 +919,7 @@ All notable changes are documented here.
 - chore: add pre-commit hooks for black and ruff
 
 
+### 2024-03-26
+- fix: handle DNF laps in multi-driver comparison mode
+
+
