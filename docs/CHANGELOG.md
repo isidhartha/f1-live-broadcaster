@@ -923,3 +923,7 @@ All notable changes are documented here.
 - fix: handle DNF laps in multi-driver comparison mode
 
 
+### 2024-03-26
+- refactor: split large render function into focused helpers
+
+
