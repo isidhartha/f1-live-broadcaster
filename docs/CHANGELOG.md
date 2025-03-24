@@ -927,3 +927,7 @@ All notable changes are documented here.
 - refactor: split large render function into focused helpers
 
 
+### 2024-03-26
+- fix: resolve crash when selected driver has zero valid laps
+
+
