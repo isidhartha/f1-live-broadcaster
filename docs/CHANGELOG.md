@@ -935,3 +935,7 @@ All notable changes are documented here.
 - feat: implement weather condition overlay on race charts
 
 
+### 2024-04-06
+- fix: handle FastF1 API rate limit with backoff
+
+
