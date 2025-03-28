@@ -939,3 +939,7 @@ All notable changes are documented here.
 - fix: handle FastF1 API rate limit with backoff
 
 
+### 2024-04-18
+- refactor: consolidate session loading into utility class
+
+
