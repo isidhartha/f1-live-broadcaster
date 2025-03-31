@@ -943,3 +943,7 @@ All notable changes are documented here.
 - refactor: consolidate session loading into utility class
 
 
+### 2024-05-02
+- refactor: simplify telemetry alignment with vectorised ops
+
+
