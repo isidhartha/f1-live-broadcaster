@@ -947,3 +947,7 @@ All notable changes are documented here.
 - refactor: simplify telemetry alignment with vectorised ops
 
 
+### 2024-05-03
+- feat: add fastest lap highlight across all drivers
+
+
