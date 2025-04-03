@@ -951,3 +951,7 @@ All notable changes are documented here.
 - feat: add fastest lap highlight across all drivers
 
 
+### 2024-05-05
+- docs: update installation steps for Windows users
+
+
