@@ -955,3 +955,7 @@ All notable changes are documented here.
 - docs: update installation steps for Windows users
 
 
+### 2024-05-10
+- fix: handle FastF1 API rate limit with backoff
+
+
