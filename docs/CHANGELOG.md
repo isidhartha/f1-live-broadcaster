@@ -963,3 +963,7 @@ All notable changes are documented here.
 - fix: handle DNF laps in multi-driver comparison mode
 
 
+### 2024-05-13
+- fix: handle FastF1 API rate limit with backoff
+
+
