@@ -967,3 +967,7 @@ All notable changes are documented here.
 - fix: handle FastF1 API rate limit with backoff
 
 
+### 2024-05-17
+- feat: add gear trace visualization alongside speed profile
+
+
