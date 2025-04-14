@@ -971,3 +971,7 @@ All notable changes are documented here.
 - feat: add gear trace visualization alongside speed profile
 
 
+### 2024-05-20
+- feat: implement interpolated distance axis for alignment
+
+
