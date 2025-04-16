@@ -975,3 +975,7 @@ All notable changes are documented here.
 - feat: implement interpolated distance axis for alignment
 
 
+### 2024-05-20
+- fix: fix interpolation edge case at lap start boundary
+
+
