@@ -987,3 +987,7 @@ All notable changes are documented here.
 - refactor: extract circuit map renderer to separate class
 
 
+### 2024-05-24
+- test: add integration test with cached 2023 session data
+
+
