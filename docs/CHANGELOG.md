@@ -991,3 +991,7 @@ All notable changes are documented here.
 - test: add integration test with cached 2023 session data
 
 
+### 2024-05-25
+- feat: implement lap telemetry parser for speed and throttle channels
+
+
