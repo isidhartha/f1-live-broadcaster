@@ -995,3 +995,7 @@ All notable changes are documented here.
 - feat: implement lap telemetry parser for speed and throttle channels
 
 
+### 2024-05-27
+- refactor: consolidate session loading into utility class
+
+
