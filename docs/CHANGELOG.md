@@ -1003,3 +1003,7 @@ All notable changes are documented here.
 - docs: add troubleshooting section for headless display
 
 
+### 2024-06-05
+- fix: resolve crash when selected driver has zero valid laps
+
+
