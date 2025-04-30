@@ -1007,3 +1007,7 @@ All notable changes are documented here.
 - fix: resolve crash when selected driver has zero valid laps
 
 
+### 2024-06-10
+- feat: add gap-to-leader streaming in milliseconds
+
+
