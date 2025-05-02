@@ -1011,3 +1011,7 @@ All notable changes are documented here.
 - feat: add gap-to-leader streaming in milliseconds
 
 
+### 2024-06-14
+- refactor: simplify telemetry alignment with vectorised ops
+
+
