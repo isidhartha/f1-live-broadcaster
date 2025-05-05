@@ -1015,3 +1015,7 @@ All notable changes are documented here.
 - refactor: simplify telemetry alignment with vectorised ops
 
 
+### 2024-06-18
+- perf: use numpy vectorisation in telemetry alignment
+
+
