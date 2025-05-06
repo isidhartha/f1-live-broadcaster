@@ -1019,3 +1019,7 @@ All notable changes are documented here.
 - perf: use numpy vectorisation in telemetry alignment
 
 
+### 2024-06-22
+- chore: add fastf1_cache to .gitignore
+
+
