@@ -1027,3 +1027,7 @@ All notable changes are documented here.
 - chore: clean up unused imports across modules
 
 
+### 2024-06-26
+- feat: add multi-driver telemetry comparison overlay
+
+
