@@ -1031,3 +1031,7 @@ All notable changes are documented here.
 - feat: add multi-driver telemetry comparison overlay
 
 
+### 2024-06-27
+- fix: correct tyre compound mapping for 2022 season codes
+
+
