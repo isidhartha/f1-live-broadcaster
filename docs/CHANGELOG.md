@@ -1035,3 +1035,7 @@ All notable changes are documented here.
 - fix: correct tyre compound mapping for 2022 season codes
 
 
+### 2024-06-27
+- feat: add lap time delta chart between selected drivers
+
+
