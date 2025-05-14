@@ -1039,3 +1039,7 @@ All notable changes are documented here.
 - feat: add lap time delta chart between selected drivers
 
 
+### 2024-07-03
+- feat: add configurable FastF1 cache dir via environment
+
+
