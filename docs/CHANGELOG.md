@@ -1043,3 +1043,7 @@ All notable changes are documented here.
 - feat: add configurable FastF1 cache dir via environment
 
 
+### 2024-07-03
+- docs: update installation steps for Windows users
+
+
