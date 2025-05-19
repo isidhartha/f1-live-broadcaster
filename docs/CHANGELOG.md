@@ -1047,3 +1047,7 @@ All notable changes are documented here.
 - docs: update installation steps for Windows users
 
 
+### 2024-07-03
+- perf: reduce peak memory in multi-driver comparison
+
+
