@@ -1051,3 +1051,7 @@ All notable changes are documented here.
 - perf: reduce peak memory in multi-driver comparison
 
 
+### 2024-07-05
+- fix: fix incorrect lap count when VSC period is active
+
+
