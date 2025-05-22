@@ -1055,3 +1055,7 @@ All notable changes are documented here.
 - fix: fix incorrect lap count when VSC period is active
 
 
+### 2024-07-07
+- fix: handle missing pit stop data in cached sessions
+
+
