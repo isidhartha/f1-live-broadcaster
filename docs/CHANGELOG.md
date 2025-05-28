@@ -1067,3 +1067,7 @@ All notable changes are documented here.
 - test: add WebSocket broadcast unit tests
 
 
+### 2024-07-17
+- test: add integration test with cached 2023 session data
+
+
