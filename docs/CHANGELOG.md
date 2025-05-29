@@ -1071,3 +1071,7 @@ All notable changes are documented here.
 - test: add integration test with cached 2023 session data
 
 
+### 2024-07-18
+- feat: implement tyre compound colour coding on traces
+
+
