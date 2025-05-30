@@ -1075,3 +1075,7 @@ All notable changes are documented here.
 - feat: implement tyre compound colour coding on traces
 
 
+### 2024-07-19
+- feat: add automatic reconnection for dropped clients
+
+
