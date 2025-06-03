@@ -1079,3 +1079,7 @@ All notable changes are documented here.
 - feat: add automatic reconnection for dropped clients
 
 
+### 2024-07-29
+- docs: add circuit map colour legend documentation
+
+
