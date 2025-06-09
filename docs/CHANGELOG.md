@@ -1083,3 +1083,7 @@ All notable changes are documented here.
 - docs: add circuit map colour legend documentation
 
 
+### 2024-07-30
+- refactor: rename ambiguous variables in lap parser module
+
+
