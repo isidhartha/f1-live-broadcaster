@@ -1087,3 +1087,7 @@ All notable changes are documented here.
 - refactor: rename ambiguous variables in lap parser module
 
 
+### 2024-08-02
+- docs: document WebSocket message schema in docs/API.md
+
+
