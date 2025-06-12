@@ -1091,3 +1091,7 @@ All notable changes are documented here.
 - docs: document WebSocket message schema in docs/API.md
 
 
+### 2024-08-02
+- style: normalise import ordering with isort
+
+
