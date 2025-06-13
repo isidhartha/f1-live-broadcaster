@@ -1095,3 +1095,7 @@ All notable changes are documented here.
 - style: normalise import ordering with isort
 
 
+### 2024-08-08
+- refactor: replace manual loop with pandas apply in parser
+
+
