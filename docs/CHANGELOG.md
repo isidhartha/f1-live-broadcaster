@@ -1099,3 +1099,7 @@ All notable changes are documented here.
 - refactor: replace manual loop with pandas apply in parser
 
 
+### 2024-08-12
+- docs: document all telemetry column definitions and units
+
+
