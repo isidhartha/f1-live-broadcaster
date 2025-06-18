@@ -1107,3 +1107,7 @@ All notable changes are documented here.
 - style: normalise import ordering with isort
 
 
+### 2024-08-26
+- test: add WebSocket broadcast unit tests
+
+
