@@ -1111,3 +1111,7 @@ All notable changes are documented here.
 - test: add WebSocket broadcast unit tests
 
 
+### 2024-08-26
+- feat: add gap-to-leader streaming in milliseconds
+
+
