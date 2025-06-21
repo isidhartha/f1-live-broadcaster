@@ -1115,3 +1115,7 @@ All notable changes are documented here.
 - feat: add gap-to-leader streaming in milliseconds
 
 
+### 2024-08-27
+- feat: implement session selection via interactive prompt
+
+
