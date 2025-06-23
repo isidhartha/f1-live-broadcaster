@@ -1119,3 +1119,7 @@ All notable changes are documented here.
 - feat: implement session selection via interactive prompt
 
 
+### 2024-08-29
+- docs: add lap comparison usage examples to README
+
+
