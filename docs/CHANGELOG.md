@@ -1123,3 +1123,7 @@ All notable changes are documented here.
 - docs: add lap comparison usage examples to README
 
 
+### 2024-09-06
+- feat: add FastF1 session loader with local cache support
+
+
