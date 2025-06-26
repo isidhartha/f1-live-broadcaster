@@ -1127,3 +1127,7 @@ All notable changes are documented here.
 - feat: add FastF1 session loader with local cache support
 
 
+### 2024-09-06
+- docs: update installation steps for Windows users
+
+
