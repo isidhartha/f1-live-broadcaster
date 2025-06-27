@@ -1131,3 +1131,7 @@ All notable changes are documented here.
 - docs: update installation steps for Windows users
 
 
+### 2024-09-17
+- refactor: split large render function into focused helpers
+
+
