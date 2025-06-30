@@ -1135,3 +1135,7 @@ All notable changes are documented here.
 - refactor: split large render function into focused helpers
 
 
+### 2024-09-19
+- fix: correct lap time parsing for sector 3 edge case
+
+
