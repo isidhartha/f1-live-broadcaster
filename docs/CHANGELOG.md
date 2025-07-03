@@ -1143,3 +1143,7 @@ All notable changes are documented here.
 - fix: correct DRS detection for Monaco street circuit
 
 
+### 2024-09-23
+- chore: pin pandas version for dtype compatibility
+
+
