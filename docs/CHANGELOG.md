@@ -1151,3 +1151,7 @@ All notable changes are documented here.
 - chore: clean up unused imports across modules
 
 
+### 2024-09-28
+- feat: add FastF1 session loader with local cache support
+
+
