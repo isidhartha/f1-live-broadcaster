@@ -1155,3 +1155,7 @@ All notable changes are documented here.
 - feat: add FastF1 session loader with local cache support
 
 
+### 2024-09-29
+- fix: resolve encoding issue in non-ASCII driver name display
+
+
