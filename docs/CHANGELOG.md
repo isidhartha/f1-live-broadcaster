@@ -1159,3 +1159,7 @@ All notable changes are documented here.
 - fix: resolve encoding issue in non-ASCII driver name display
 
 
+### 2024-10-14
+- refactor: split large render function into focused helpers
+
+
