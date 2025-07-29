@@ -1163,3 +1163,7 @@ All notable changes are documented here.
 - refactor: split large render function into focused helpers
 
 
+### 2024-10-19
+- feat: add fastest lap highlight across all drivers
+
+
