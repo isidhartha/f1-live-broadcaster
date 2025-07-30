@@ -1167,3 +1167,7 @@ All notable changes are documented here.
 - feat: add fastest lap highlight across all drivers
 
 
+### 2024-10-23
+- docs: add lap comparison usage examples to README
+
+
