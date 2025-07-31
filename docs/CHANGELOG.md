@@ -1171,3 +1171,7 @@ All notable changes are documented here.
 - docs: add lap comparison usage examples to README
 
 
+### 2024-10-28
+- chore: pin pandas version for dtype compatibility
+
+
