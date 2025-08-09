@@ -1175,3 +1175,7 @@ All notable changes are documented here.
 - chore: pin pandas version for dtype compatibility
 
 
+### 2024-10-31
+- fix: handle missing telemetry for early 2022 season races
+
+
