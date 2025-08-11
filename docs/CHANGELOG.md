@@ -1179,3 +1179,7 @@ All notable changes are documented here.
 - fix: handle missing telemetry for early 2022 season races
 
 
+### 2024-11-08
+- feat: add lap time delta chart between selected drivers
+
+
