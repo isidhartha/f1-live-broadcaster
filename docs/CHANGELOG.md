@@ -1183,3 +1183,7 @@ All notable changes are documented here.
 - feat: add lap time delta chart between selected drivers
 
 
+### 2024-11-15
+- fix: correct sector boundary detection for specific circuits
+
+
