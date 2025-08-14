@@ -1187,3 +1187,7 @@ All notable changes are documented here.
 - fix: correct sector boundary detection for specific circuits
 
 
+### 2024-11-15
+- feat: add race position changes chart over full distance
+
+
