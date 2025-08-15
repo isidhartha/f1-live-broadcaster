@@ -1191,3 +1191,7 @@ All notable changes are documented here.
 - feat: add race position changes chart over full distance
 
 
+### 2024-11-19
+- test: add unit tests for lap time parser
+
+
