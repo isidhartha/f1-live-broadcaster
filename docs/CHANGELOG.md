@@ -1195,3 +1195,7 @@ All notable changes are documented here.
 - test: add unit tests for lap time parser
 
 
+### 2024-11-23
+- feat: implement session selection via interactive prompt
+
+
