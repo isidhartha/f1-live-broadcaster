@@ -1199,3 +1199,7 @@ All notable changes are documented here.
 - feat: implement session selection via interactive prompt
 
 
+### 2024-11-24
+- fix: correct tyre compound mapping for 2022 season codes
+
+
