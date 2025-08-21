@@ -1203,3 +1203,7 @@ All notable changes are documented here.
 - fix: correct tyre compound mapping for 2022 season codes
 
 
+### 2024-11-27
+- docs: add circuit map colour legend documentation
+
+
