@@ -1207,3 +1207,7 @@ All notable changes are documented here.
 - docs: add circuit map colour legend documentation
 
 
+### 2024-11-29
+- feat: add pit stop detection and automatic lap exclusion
+
+
