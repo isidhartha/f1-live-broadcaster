@@ -1211,3 +1211,7 @@ All notable changes are documented here.
 - feat: add pit stop detection and automatic lap exclusion
 
 
+### 2024-12-01
+- feat: add rich terminal UI with live leaderboard display
+
+
