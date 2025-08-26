@@ -1215,3 +1215,7 @@ All notable changes are documented here.
 - feat: add rich terminal UI with live leaderboard display
 
 
+### 2024-12-03
+- feat: add session selector for race qualifying and practice
+
+
