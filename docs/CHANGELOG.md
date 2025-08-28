@@ -1219,3 +1219,7 @@ All notable changes are documented here.
 - feat: add session selector for race qualifying and practice
 
 
+### 2024-12-04
+- feat: implement batch circuit map export for all drivers
+
+
