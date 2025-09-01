@@ -1227,3 +1227,7 @@ All notable changes are documented here.
 - docs: update installation steps for Windows users
 
 
+### 2024-12-11
+- fix: resolve crash when selected driver has zero valid laps
+
+
