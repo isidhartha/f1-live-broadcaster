@@ -1239,3 +1239,7 @@ All notable changes are documented here.
 - feat: implement circuit map with racing line overlay
 
 
+### 2024-12-24
+- refactor: replace manual loop with pandas apply in parser
+
+
