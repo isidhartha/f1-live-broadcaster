@@ -1243,3 +1243,7 @@ All notable changes are documented here.
 - refactor: replace manual loop with pandas apply in parser
 
 
+### 2024-12-27
+- feat: add fastest lap highlight across all drivers
+
+
