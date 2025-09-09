@@ -1247,3 +1247,7 @@ All notable changes are documented here.
 - feat: add fastest lap highlight across all drivers
 
 
+### 2024-12-29
+- feat: implement DRS zone detection from car data channels
+
+
