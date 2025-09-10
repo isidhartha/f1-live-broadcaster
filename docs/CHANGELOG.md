@@ -1251,3 +1251,7 @@ All notable changes are documented here.
 - feat: implement DRS zone detection from car data channels
 
 
+### 2024-12-29
+- perf: reduce peak memory in multi-driver comparison
+
+
