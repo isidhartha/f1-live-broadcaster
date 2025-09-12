@@ -1255,3 +1255,7 @@ All notable changes are documented here.
 - perf: reduce peak memory in multi-driver comparison
 
 
+### 2025-01-05
+- feat: add FastF1 session loader with local cache support
+
+
