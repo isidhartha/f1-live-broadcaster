@@ -1259,3 +1259,7 @@ All notable changes are documented here.
 - feat: add FastF1 session loader with local cache support
 
 
+### 2025-01-05
+- chore: pin pandas version for dtype compatibility
+
+
