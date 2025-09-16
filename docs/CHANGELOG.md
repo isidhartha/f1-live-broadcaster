@@ -1263,3 +1263,7 @@ All notable changes are documented here.
 - chore: pin pandas version for dtype compatibility
 
 
+### 2025-01-08
+- fix: fix interpolation edge case at lap start boundary
+
+
