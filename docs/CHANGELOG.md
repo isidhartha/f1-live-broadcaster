@@ -1267,3 +1267,7 @@ All notable changes are documented here.
 - fix: fix interpolation edge case at lap start boundary
 
 
+### 2025-01-08
+- fix: handle DNF laps in multi-driver comparison mode
+
+
