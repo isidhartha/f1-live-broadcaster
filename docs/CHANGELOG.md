@@ -1271,3 +1271,7 @@ All notable changes are documented here.
 - fix: handle DNF laps in multi-driver comparison mode
 
 
+### 2025-01-13
+- feat: add session selector for race qualifying and practice
+
+
