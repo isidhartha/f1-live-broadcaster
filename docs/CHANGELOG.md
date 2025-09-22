@@ -1275,3 +1275,7 @@ All notable changes are documented here.
 - feat: add session selector for race qualifying and practice
 
 
+### 2025-01-24
+- feat: add race position changes chart over full distance
+
+
