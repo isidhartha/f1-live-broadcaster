@@ -1283,3 +1283,7 @@ All notable changes are documented here.
 - feat: add rich terminal UI with live leaderboard display
 
 
+### 2025-01-28
+- refactor: simplify telemetry alignment with vectorised ops
+
+
