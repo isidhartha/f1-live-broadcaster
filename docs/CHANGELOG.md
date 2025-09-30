@@ -1295,3 +1295,7 @@ All notable changes are documented here.
 - chore: clean up unused imports across modules
 
 
+### 2025-02-06
+- feat: implement driver pace heatmap by lap
+
+
