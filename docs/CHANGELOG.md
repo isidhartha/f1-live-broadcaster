@@ -1303,3 +1303,7 @@ All notable changes are documented here.
 - feat: implement multi-client WebSocket fan-out server
 
 
+### 2025-03-01
+- refactor: replace manual loop with pandas apply in parser
+
+
