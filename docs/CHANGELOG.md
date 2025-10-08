@@ -1311,3 +1311,7 @@ All notable changes are documented here.
 - refactor: simplify telemetry alignment with vectorised ops
 
 
+### 2025-03-13
+- test: add tests for telemetry alignment edge cases
+
+
