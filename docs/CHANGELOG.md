@@ -1315,3 +1315,7 @@ All notable changes are documented here.
 - test: add tests for telemetry alignment edge cases
 
 
+### 2025-03-13
+- feat: implement brake pressure overlay on lap comparison
+
+
