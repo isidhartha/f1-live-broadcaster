@@ -1319,3 +1319,7 @@ All notable changes are documented here.
 - feat: implement brake pressure overlay on lap comparison
 
 
+### 2025-03-14
+- docs: update installation steps for Windows users
+
+
