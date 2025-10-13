@@ -1323,3 +1323,7 @@ All notable changes are documented here.
 - docs: update installation steps for Windows users
 
 
+### 2025-03-21
+- docs: add lap comparison usage examples to README
+
+
