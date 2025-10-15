@@ -1327,3 +1327,7 @@ All notable changes are documented here.
 - docs: add lap comparison usage examples to README
 
 
+### 2025-03-21
+- feat: implement batch circuit map export for all drivers
+
+
