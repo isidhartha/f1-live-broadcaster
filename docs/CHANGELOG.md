@@ -1331,3 +1331,7 @@ All notable changes are documented here.
 - feat: implement batch circuit map export for all drivers
 
 
+### 2025-04-02
+- refactor: separate visualization from data processing logic
+
+
