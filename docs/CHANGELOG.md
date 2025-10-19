@@ -1335,3 +1335,7 @@ All notable changes are documented here.
 - refactor: separate visualization from data processing logic
 
 
+### 2025-04-02
+- fix: correct sector boundary detection for specific circuits
+
+
