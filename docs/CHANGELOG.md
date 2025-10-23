@@ -1347,3 +1347,7 @@ All notable changes are documented here.
 - style: normalise import ordering with isort
 
 
+### 2025-04-04
+- feat: implement brake pressure overlay on lap comparison
+
+
