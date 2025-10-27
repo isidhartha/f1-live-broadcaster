@@ -1355,3 +1355,7 @@ All notable changes are documented here.
 - test: add regression test for DNF lap exclusion logic
 
 
+### 2025-04-10
+- feat: implement DRS zone detection from car data channels
+
+
