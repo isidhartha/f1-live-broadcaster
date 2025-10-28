@@ -1359,3 +1359,7 @@ All notable changes are documented here.
 - feat: implement DRS zone detection from car data channels
 
 
+### 2025-04-12
+- chore: pin pandas version for dtype compatibility
+
+
