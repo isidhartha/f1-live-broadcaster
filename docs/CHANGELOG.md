@@ -1363,3 +1363,7 @@ All notable changes are documented here.
 - chore: pin pandas version for dtype compatibility
 
 
+### 2025-04-14
+- refactor: rename ambiguous variables in lap parser module
+
+
