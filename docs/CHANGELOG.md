@@ -1367,3 +1367,7 @@ All notable changes are documented here.
 - refactor: rename ambiguous variables in lap parser module
 
 
+### 2025-04-14
+- feat: add automatic reconnection for dropped clients
+
+
