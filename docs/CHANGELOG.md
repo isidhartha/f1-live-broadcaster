@@ -1371,3 +1371,7 @@ All notable changes are documented here.
 - feat: add automatic reconnection for dropped clients
 
 
+### 2025-04-16
+- feat: implement weather condition overlay on race charts
+
+
