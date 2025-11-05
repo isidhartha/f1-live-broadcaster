@@ -1375,3 +1375,7 @@ All notable changes are documented here.
 - feat: implement weather condition overlay on race charts
 
 
+### 2025-04-16
+- fix: resolve crash when selected driver has zero valid laps
+
+
