@@ -1383,3 +1383,7 @@ All notable changes are documented here.
 - chore: update FastF1 dependency to 3.3.x
 
 
+### 2025-04-17
+- feat: add configurable FastF1 cache dir via environment
+
+
