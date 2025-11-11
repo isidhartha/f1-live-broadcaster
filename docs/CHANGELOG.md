@@ -1387,3 +1387,7 @@ All notable changes are documented here.
 - feat: add configurable FastF1 cache dir via environment
 
 
+### 2025-04-18
+- feat: add gap-to-leader streaming in milliseconds
+
+
