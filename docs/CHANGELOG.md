@@ -1391,3 +1391,7 @@ All notable changes are documented here.
 - feat: add gap-to-leader streaming in milliseconds
 
 
+### 2025-04-18
+- fix: resolve NaN values in telemetry alignment step
+
+
