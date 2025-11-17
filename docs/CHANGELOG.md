@@ -1399,3 +1399,7 @@ All notable changes are documented here.
 - docs: add lap comparison usage examples to README
 
 
+### 2025-04-22
+- docs: add troubleshooting section for headless display
+
+
