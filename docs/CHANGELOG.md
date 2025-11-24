@@ -1415,3 +1415,7 @@ All notable changes are documented here.
 - feat: implement DRS zone detection from car data channels
 
 
+### 2025-05-02
+- feat: implement circuit map with racing line overlay
+
+
