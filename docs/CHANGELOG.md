@@ -1419,3 +1419,7 @@ All notable changes are documented here.
 - feat: implement circuit map with racing line overlay
 
 
+### 2025-05-06
+- chore: update FastF1 dependency to 3.3.x
+
+
