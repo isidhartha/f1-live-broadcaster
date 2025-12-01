@@ -1431,3 +1431,7 @@ All notable changes are documented here.
 - fix: resolve NaN values in telemetry alignment step
 
 
+### 2025-05-12
+- docs: add lap comparison usage examples to README
+
+
