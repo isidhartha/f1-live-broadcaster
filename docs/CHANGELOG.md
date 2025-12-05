@@ -1443,3 +1443,7 @@ All notable changes are documented here.
 - feat: add race position changes chart over full distance
 
 
+### 2025-05-23
+- feat: implement driver pace heatmap by lap
+
+
