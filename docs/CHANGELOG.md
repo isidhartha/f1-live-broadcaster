@@ -1447,3 +1447,7 @@ All notable changes are documented here.
 - feat: implement driver pace heatmap by lap
 
 
+### 2025-06-07
+- feat: implement multi-client WebSocket fan-out server
+
+
