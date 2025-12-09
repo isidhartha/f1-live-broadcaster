@@ -1451,3 +1451,7 @@ All notable changes are documented here.
 - feat: implement multi-client WebSocket fan-out server
 
 
+### 2025-06-12
+- feat: add lap time delta chart between selected drivers
+
+
