@@ -1455,3 +1455,7 @@ All notable changes are documented here.
 - feat: add lap time delta chart between selected drivers
 
 
+### 2025-06-19
+- feat: implement circuit map with racing line overlay
+
+
