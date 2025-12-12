@@ -1459,3 +1459,7 @@ All notable changes are documented here.
 - feat: implement circuit map with racing line overlay
 
 
+### 2025-07-02
+- refactor: simplify telemetry alignment with vectorised ops
+
+
