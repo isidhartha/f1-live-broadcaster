@@ -1463,3 +1463,7 @@ All notable changes are documented here.
 - refactor: simplify telemetry alignment with vectorised ops
 
 
+### 2025-07-03
+- feat: implement lap telemetry parser for speed and throttle channels
+
+
