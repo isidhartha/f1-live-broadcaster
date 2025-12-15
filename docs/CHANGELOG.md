@@ -1467,3 +1467,7 @@ All notable changes are documented here.
 - feat: implement lap telemetry parser for speed and throttle channels
 
 
+### 2025-07-08
+- feat: add compound strategy timeline for full race
+
+
