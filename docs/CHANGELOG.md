@@ -1471,3 +1471,7 @@ All notable changes are documented here.
 - feat: add compound strategy timeline for full race
 
 
+### 2025-07-09
+- refactor: extract circuit map renderer to separate class
+
+
