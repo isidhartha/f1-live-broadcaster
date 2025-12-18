@@ -1475,3 +1475,7 @@ All notable changes are documented here.
 - refactor: extract circuit map renderer to separate class
 
 
+### 2025-07-09
+- fix: correct sector boundary detection for specific circuits
+
+
