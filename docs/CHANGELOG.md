@@ -1479,3 +1479,7 @@ All notable changes are documented here.
 - fix: correct sector boundary detection for specific circuits
 
 
+### 2025-07-18
+- docs: add troubleshooting section for headless display
+
+
