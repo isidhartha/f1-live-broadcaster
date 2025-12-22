@@ -1483,3 +1483,7 @@ All notable changes are documented here.
 - docs: add troubleshooting section for headless display
 
 
+### 2025-07-19
+- fix: handle timezone offset in session timestamp parsing
+
+
