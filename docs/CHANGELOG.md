@@ -1487,3 +1487,7 @@ All notable changes are documented here.
 - fix: handle timezone offset in session timestamp parsing
 
 
+### 2025-07-21
+- feat: add multi-driver telemetry comparison overlay
+
+
