@@ -1491,3 +1491,7 @@ All notable changes are documented here.
 - feat: add multi-driver telemetry comparison overlay
 
 
+### 2025-07-22
+- fix: resolve NaN values in telemetry alignment step
+
+
