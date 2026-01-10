@@ -1495,3 +1495,7 @@ All notable changes are documented here.
 - fix: resolve NaN values in telemetry alignment step
 
 
+### 2025-07-26
+- feat: implement brake pressure overlay on lap comparison
+
+
