@@ -1503,3 +1503,7 @@ All notable changes are documented here.
 - refactor: extract all constants to config module
 
 
+### 2025-08-01
+- fix: correct tyre compound mapping for 2022 season codes
+
+
