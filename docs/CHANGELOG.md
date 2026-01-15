@@ -1507,3 +1507,7 @@ All notable changes are documented here.
 - fix: correct tyre compound mapping for 2022 season codes
 
 
+### 2025-08-01
+- feat: implement DRS zone detection from car data channels
+
+
