@@ -1511,3 +1511,7 @@ All notable changes are documented here.
 - feat: implement DRS zone detection from car data channels
 
 
+### 2025-08-03
+- refactor: split large render function into focused helpers
+
+
