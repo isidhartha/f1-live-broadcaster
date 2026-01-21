@@ -1515,3 +1515,7 @@ All notable changes are documented here.
 - refactor: split large render function into focused helpers
 
 
+### 2025-08-07
+- chore: update FastF1 dependency to 3.3.x
+
+
