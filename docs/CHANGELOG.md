@@ -1523,3 +1523,7 @@ All notable changes are documented here.
 - feat: implement circuit map with racing line overlay
 
 
+### 2025-08-11
+- fix: resolve crash when selected driver has zero valid laps
+
+
