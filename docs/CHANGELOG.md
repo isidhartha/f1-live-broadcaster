@@ -1527,3 +1527,7 @@ All notable changes are documented here.
 - fix: resolve crash when selected driver has zero valid laps
 
 
+### 2025-08-13
+- refactor: extract all constants to config module
+
+
