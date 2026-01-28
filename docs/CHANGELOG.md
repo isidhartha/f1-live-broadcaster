@@ -1531,3 +1531,7 @@ All notable changes are documented here.
 - refactor: extract all constants to config module
 
 
+### 2025-08-16
+- refactor: split large render function into focused helpers
+
+
