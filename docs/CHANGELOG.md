@@ -1535,3 +1535,7 @@ All notable changes are documented here.
 - refactor: split large render function into focused helpers
 
 
+### 2025-08-18
+- fix: handle missing pit stop data in cached sessions
+
+
