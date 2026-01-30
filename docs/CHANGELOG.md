@@ -1539,3 +1539,7 @@ All notable changes are documented here.
 - fix: handle missing pit stop data in cached sessions
 
 
+### 2025-08-26
+- feat: implement synthetic lap data fallback for CI
+
+
