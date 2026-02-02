@@ -1543,3 +1543,7 @@ All notable changes are documented here.
 - feat: implement synthetic lap data fallback for CI
 
 
+### 2025-08-26
+- feat: implement session selection via interactive prompt
+
+
