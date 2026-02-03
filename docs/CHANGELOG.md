@@ -1547,3 +1547,7 @@ All notable changes are documented here.
 - feat: implement session selection via interactive prompt
 
 
+### 2025-09-02
+- style: normalise import ordering with isort
+
+
