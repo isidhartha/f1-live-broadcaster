@@ -1551,3 +1551,7 @@ All notable changes are documented here.
 - style: normalise import ordering with isort
 
 
+### 2025-09-04
+- feat: add gap-to-leader streaming in milliseconds
+
+
