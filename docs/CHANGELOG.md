@@ -1555,3 +1555,7 @@ All notable changes are documented here.
 - feat: add gap-to-leader streaming in milliseconds
 
 
+### 2025-09-07
+- fix: handle missing telemetry for early 2022 season races
+
+
