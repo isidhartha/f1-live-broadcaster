@@ -1559,3 +1559,7 @@ All notable changes are documented here.
 - fix: handle missing telemetry for early 2022 season races
 
 
+### 2025-09-12
+- chore: add fastf1_cache to .gitignore
+
+
