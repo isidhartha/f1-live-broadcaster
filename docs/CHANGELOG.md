@@ -1563,3 +1563,7 @@ All notable changes are documented here.
 - chore: add fastf1_cache to .gitignore
 
 
+### 2025-09-15
+- feat: add compound strategy timeline for full race
+
+
