@@ -1567,3 +1567,7 @@ All notable changes are documented here.
 - feat: add compound strategy timeline for full race
 
 
+### 2025-09-16
+- fix: resolve encoding issue in non-ASCII driver name display
+
+
