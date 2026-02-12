@@ -1571,3 +1571,7 @@ All notable changes are documented here.
 - fix: resolve encoding issue in non-ASCII driver name display
 
 
+### 2025-09-16
+- fix: correct time alignment when laps share same timestamp
+
+
