@@ -1575,3 +1575,7 @@ All notable changes are documented here.
 - fix: correct time alignment when laps share same timestamp
 
 
+### 2025-09-19
+- feat: implement interpolated distance axis for alignment
+
+
