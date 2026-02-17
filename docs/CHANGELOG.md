@@ -1579,3 +1579,7 @@ All notable changes are documented here.
 - feat: implement interpolated distance axis for alignment
 
 
+### 2025-09-24
+- refactor: split large render function into focused helpers
+
+
