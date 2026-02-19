@@ -1587,3 +1587,7 @@ All notable changes are documented here.
 - refactor: separate visualization from data processing logic
 
 
+### 2025-10-01
+- feat: add FastF1 session loader with local cache support
+
+
