@@ -1591,3 +1591,7 @@ All notable changes are documented here.
 - feat: add FastF1 session loader with local cache support
 
 
+### 2025-10-03
+- test: add regression test for DNF lap exclusion logic
+
+
