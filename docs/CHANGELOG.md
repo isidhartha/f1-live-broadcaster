@@ -1595,3 +1595,7 @@ All notable changes are documented here.
 - test: add regression test for DNF lap exclusion logic
 
 
+### 2025-10-05
+- feat: add fastest lap highlight across all drivers
+
+
