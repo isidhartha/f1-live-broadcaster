@@ -1603,3 +1603,7 @@ All notable changes are documented here.
 - feat: add multi-driver telemetry comparison overlay
 
 
+### 2025-11-02
+- feat: add fastest lap highlight across all drivers
+
+
