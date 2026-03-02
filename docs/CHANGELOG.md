@@ -1607,3 +1607,7 @@ All notable changes are documented here.
 - feat: add fastest lap highlight across all drivers
 
 
+### 2025-11-03
+- style: normalise import ordering with isort
+
+
