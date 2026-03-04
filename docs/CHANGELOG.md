@@ -1615,3 +1615,7 @@ All notable changes are documented here.
 - fix: fix matplotlib display on headless CI environments
 
 
+### 2025-11-11
+- refactor: rename ambiguous variables in lap parser module
+
+
