@@ -1619,3 +1619,7 @@ All notable changes are documented here.
 - refactor: rename ambiguous variables in lap parser module
 
 
+### 2025-11-12
+- feat: add session selector for race qualifying and practice
+
+
