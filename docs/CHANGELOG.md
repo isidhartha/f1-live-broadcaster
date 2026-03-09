@@ -1623,3 +1623,7 @@ All notable changes are documented here.
 - feat: add session selector for race qualifying and practice
 
 
+### 2025-11-12
+- feat: add FastF1 session loader with local cache support
+
+
