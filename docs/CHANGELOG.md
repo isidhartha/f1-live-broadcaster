@@ -1627,3 +1627,7 @@ All notable changes are documented here.
 - feat: add FastF1 session loader with local cache support
 
 
+### 2025-11-14
+- perf: use numpy vectorisation in telemetry alignment
+
+
