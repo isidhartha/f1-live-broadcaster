@@ -1631,3 +1631,7 @@ All notable changes are documented here.
 - perf: use numpy vectorisation in telemetry alignment
 
 
+### 2025-11-25
+- test: add tests for telemetry alignment edge cases
+
+
