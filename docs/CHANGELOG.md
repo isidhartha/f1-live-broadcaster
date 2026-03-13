@@ -1635,3 +1635,7 @@ All notable changes are documented here.
 - test: add tests for telemetry alignment edge cases
 
 
+### 2025-11-28
+- feat: implement live WebSocket broadcast for session data
+
+
