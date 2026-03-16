@@ -1639,3 +1639,7 @@ All notable changes are documented here.
 - feat: implement live WebSocket broadcast for session data
 
 
+### 2025-12-19
+- perf: use numpy vectorisation in telemetry alignment
+
+
