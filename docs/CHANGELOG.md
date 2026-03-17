@@ -1643,3 +1643,7 @@ All notable changes are documented here.
 - perf: use numpy vectorisation in telemetry alignment
 
 
+### 2025-12-19
+- feat: implement driver pace heatmap by lap
+
+
