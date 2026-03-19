@@ -1647,3 +1647,7 @@ All notable changes are documented here.
 - feat: implement driver pace heatmap by lap
 
 
+### 2025-12-19
+- feat: implement session selection via interactive prompt
+
+
