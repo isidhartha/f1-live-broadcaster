@@ -1651,3 +1651,7 @@ All notable changes are documented here.
 - feat: implement session selection via interactive prompt
 
 
+### 2025-12-19
+- fix: correct lap time parsing for sector 3 edge case
+
+
