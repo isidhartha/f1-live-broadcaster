@@ -1655,3 +1655,7 @@ All notable changes are documented here.
 - fix: correct lap time parsing for sector 3 edge case
 
 
+### 2025-12-22
+- perf: reduce peak memory in multi-driver comparison
+
+
