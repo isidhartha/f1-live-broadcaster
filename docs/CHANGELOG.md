@@ -1659,3 +1659,7 @@ All notable changes are documented here.
 - perf: reduce peak memory in multi-driver comparison
 
 
+### 2025-12-25
+- feat: implement session selection via interactive prompt
+
+
