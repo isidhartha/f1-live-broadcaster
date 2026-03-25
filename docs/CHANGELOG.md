@@ -1663,3 +1663,7 @@ All notable changes are documented here.
 - feat: implement session selection via interactive prompt
 
 
+### 2025-12-28
+- style: fix line length violations in visualizer module
+
+
