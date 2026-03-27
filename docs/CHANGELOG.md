@@ -1667,3 +1667,7 @@ All notable changes are documented here.
 - style: fix line length violations in visualizer module
 
 
+### 2025-12-29
+- fix: fix matplotlib display on headless CI environments
+
+
