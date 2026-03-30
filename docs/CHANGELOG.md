@@ -1671,3 +1671,7 @@ All notable changes are documented here.
 - fix: fix matplotlib display on headless CI environments
 
 
+### 2025-12-31
+- test: add unit tests for lap time parser
+
+
