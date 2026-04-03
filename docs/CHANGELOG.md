@@ -1683,3 +1683,7 @@ All notable changes are documented here.
 - feat: add session selector for race qualifying and practice
 
 
+### 2026-01-26
+- fix: correct tyre compound mapping for 2022 season codes
+
+
