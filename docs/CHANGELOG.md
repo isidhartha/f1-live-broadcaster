@@ -1687,3 +1687,7 @@ All notable changes are documented here.
 - fix: correct tyre compound mapping for 2022 season codes
 
 
+### 2026-01-27
+- test: add WebSocket broadcast unit tests
+
+
