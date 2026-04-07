@@ -1691,3 +1691,7 @@ All notable changes are documented here.
 - test: add WebSocket broadcast unit tests
 
 
+### 2026-01-29
+- fix: handle timezone offset in session timestamp parsing
+
+
