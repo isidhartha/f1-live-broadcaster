@@ -1695,3 +1695,7 @@ All notable changes are documented here.
 - fix: handle timezone offset in session timestamp parsing
 
 
+### 2026-02-01
+- feat: implement brake pressure overlay on lap comparison
+
+
