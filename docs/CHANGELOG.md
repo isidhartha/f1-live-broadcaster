@@ -1703,3 +1703,7 @@ All notable changes are documented here.
 - test: add WebSocket broadcast unit tests
 
 
+### 2026-02-19
+- feat: add configurable FastF1 cache dir via environment
+
+
