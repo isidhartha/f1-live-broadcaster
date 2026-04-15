@@ -1707,3 +1707,7 @@ All notable changes are documented here.
 - feat: add configurable FastF1 cache dir via environment
 
 
+### 2026-03-02
+- perf: use numpy vectorisation in telemetry alignment
+
+
