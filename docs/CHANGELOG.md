@@ -1711,3 +1711,7 @@ All notable changes are documented here.
 - perf: use numpy vectorisation in telemetry alignment
 
 
+### 2026-03-02
+- test: add integration test with cached 2023 session data
+
+
