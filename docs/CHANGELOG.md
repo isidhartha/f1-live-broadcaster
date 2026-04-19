@@ -1715,3 +1715,7 @@ All notable changes are documented here.
 - test: add integration test with cached 2023 session data
 
 
+### 2026-03-04
+- style: format all source files with black
+
+
