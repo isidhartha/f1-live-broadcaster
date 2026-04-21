@@ -1719,3 +1719,7 @@ All notable changes are documented here.
 - style: format all source files with black
 
 
+### 2026-03-05
+- refactor: extract telemetry loading into dedicated module
+
+
