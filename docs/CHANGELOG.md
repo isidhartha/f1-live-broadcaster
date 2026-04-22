@@ -1723,3 +1723,7 @@ All notable changes are documented here.
 - refactor: extract telemetry loading into dedicated module
 
 
+### 2026-03-10
+- feat: implement synthetic lap data fallback for CI
+
+
