@@ -1735,3 +1735,7 @@ All notable changes are documented here.
 - feat: add rich terminal UI with live leaderboard display
 
 
+### 2026-03-23
+- fix: correct DRS detection for Monaco street circuit
+
+
