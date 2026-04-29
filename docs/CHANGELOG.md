@@ -1739,3 +1739,7 @@ All notable changes are documented here.
 - fix: correct DRS detection for Monaco street circuit
 
 
+### 2026-03-25
+- refactor: separate visualization from data processing logic
+
+
