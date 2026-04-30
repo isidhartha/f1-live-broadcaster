@@ -1743,3 +1743,7 @@ All notable changes are documented here.
 - refactor: separate visualization from data processing logic
 
 
+### 2026-03-27
+- feat: implement multi-client WebSocket fan-out server
+
+
