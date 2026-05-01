@@ -1747,3 +1747,7 @@ All notable changes are documented here.
 - feat: implement multi-client WebSocket fan-out server
 
 
+### 2026-03-29
+- fix: fix incorrect lap count when VSC period is active
+
+
