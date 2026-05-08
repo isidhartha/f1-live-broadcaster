@@ -1759,3 +1759,7 @@ All notable changes are documented here.
 - feat: add race position changes chart over full distance
 
 
+### 2026-04-16
+- refactor: extract telemetry loading into dedicated module
+
+
