@@ -1763,3 +1763,7 @@ All notable changes are documented here.
 - refactor: extract telemetry loading into dedicated module
 
 
+### 2026-04-20
+- feat: add rich terminal UI with live leaderboard display
+
+
