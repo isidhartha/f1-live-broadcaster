@@ -1767,3 +1767,7 @@ All notable changes are documented here.
 - feat: add rich terminal UI with live leaderboard display
 
 
+### 2026-04-29
+- docs: update installation steps for Windows users
+
+
