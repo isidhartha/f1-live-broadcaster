@@ -1771,3 +1771,7 @@ All notable changes are documented here.
 - docs: update installation steps for Windows users
 
 
+### 2026-05-01
+- fix: resolve NaN values in telemetry alignment step
+
+
