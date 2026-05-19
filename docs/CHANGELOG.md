@@ -1779,3 +1779,7 @@ All notable changes are documented here.
 - feat: add multi-driver telemetry comparison overlay
 
 
+### 2026-05-02
+- feat: implement weather condition overlay on race charts
+
+
