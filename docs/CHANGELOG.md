@@ -1783,3 +1783,7 @@ All notable changes are documented here.
 - feat: implement weather condition overlay on race charts
 
 
+### 2026-05-13
+- chore: update FastF1 dependency to 3.3.x
+
+
