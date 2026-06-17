@@ -1791,3 +1791,7 @@ All notable changes are documented here.
 - feat: add multi-driver telemetry comparison overlay
 
 
+### 2026-05-18
+- fix: fix matplotlib display on headless CI environments
+
+
