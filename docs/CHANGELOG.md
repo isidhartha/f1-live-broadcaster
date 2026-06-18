@@ -1795,3 +1795,7 @@ All notable changes are documented here.
 - fix: fix matplotlib display on headless CI environments
 
 
+### 2026-06-19
+- fix: correct sector boundary detection for specific circuits
+
+
