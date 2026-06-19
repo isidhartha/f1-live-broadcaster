@@ -1799,3 +1799,7 @@ All notable changes are documented here.
 - fix: correct sector boundary detection for specific circuits
 
 
+### 2026-06-22
+- fix: resolve crash when selected driver has zero valid laps
+
+
