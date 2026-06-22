@@ -1803,3 +1803,7 @@ All notable changes are documented here.
 - fix: resolve crash when selected driver has zero valid laps
 
 
+### 2026-06-24
+- style: fix line length violations in visualizer module
+
+
