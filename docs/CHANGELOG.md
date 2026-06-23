@@ -1807,3 +1807,7 @@ All notable changes are documented here.
 - style: fix line length violations in visualizer module
 
 
+### 2026-06-24
+- feat: add rich terminal UI with live leaderboard display
+
+
