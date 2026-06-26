@@ -1815,3 +1815,7 @@ All notable changes are documented here.
 - feat: implement tyre compound colour coding on traces
 
 
+### 2026-06-28
+- docs: add lap comparison usage examples to README
+
+
