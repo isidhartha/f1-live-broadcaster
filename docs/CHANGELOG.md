@@ -1819,3 +1819,7 @@ All notable changes are documented here.
 - docs: add lap comparison usage examples to README
 
 
+### 2026-06-29
+- feat: implement driver pace heatmap by lap
+
+
