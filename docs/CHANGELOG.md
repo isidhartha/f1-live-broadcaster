@@ -1827,3 +1827,7 @@ All notable changes are documented here.
 - docs: add circuit map colour legend documentation
 
 
+### 2026-07-01
+- refactor: move all plotting functions to visualizer module
+
+
