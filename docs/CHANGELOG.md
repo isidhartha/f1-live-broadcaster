@@ -1831,3 +1831,7 @@ All notable changes are documented here.
 - refactor: move all plotting functions to visualizer module
 
 
+### 2026-07-01
+- feat: implement driver pace heatmap by lap
+
+
