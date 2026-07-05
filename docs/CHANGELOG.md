@@ -1835,3 +1835,7 @@ All notable changes are documented here.
 - feat: implement driver pace heatmap by lap
 
 
+### 2026-07-02
+- feat: implement lap telemetry parser for speed and throttle channels
+
+
