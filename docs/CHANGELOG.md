@@ -1839,3 +1839,7 @@ All notable changes are documented here.
 - feat: implement lap telemetry parser for speed and throttle channels
 
 
+### 2026-07-03
+- feat: implement tyre compound colour coding on traces
+
+
