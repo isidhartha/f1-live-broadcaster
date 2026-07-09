@@ -1,5 +1,7 @@
 # F1 Live Broadcaster
 
+[![Discussions](https://img.shields.io/github/discussions/isidhartha/f1-live-broadcaster)](https://github.com/isidhartha/f1-live-broadcaster/discussions)
+
 A terminal-driven tool that replays cached Formula 1 telemetry over a WebSocket server, allowing any connected client to consume per-driver position data, leaderboard standings, weather snapshots, race control messages, and lap timing in real time. It ships with an interactive CLI menu for browsing the F1 calendar, downloading sessions, and controlling playback.
 
 **Author:** Ram Sidhartha
@@ -65,24 +67,38 @@ This opens the interactive CLI menu. Navigate to select a year, race weekend, an
 
 ```bash
 # Interactive menu (default)
+
+[![Discussions](https://img.shields.io/github/discussions/isidhartha/f1-live-broadcaster)](https://github.com/isidhartha/f1-live-broadcaster/discussions)
 python main.py
 
 # Run the broadcaster directly against a saved replay file
+
+[![Discussions](https://img.shields.io/github/discussions/isidhartha/f1-live-broadcaster)](https://github.com/isidhartha/f1-live-broadcaster/discussions)
 python main.py replay --data-file /path/to/session.json
 
 # Set replay speed to 2x
+
+[![Discussions](https://img.shields.io/github/discussions/isidhartha/f1-live-broadcaster)](https://github.com/isidhartha/f1-live-broadcaster/discussions)
 python main.py replay --data-file session.json --speed 2.0
 
 # Loop the replay indefinitely
+
+[![Discussions](https://img.shields.io/github/discussions/isidhartha/f1-live-broadcaster)](https://github.com/isidhartha/f1-live-broadcaster/discussions)
 python main.py replay --data-file session.json --loop
 
 # Start playing as soon as a client connects
+
+[![Discussions](https://img.shields.io/github/discussions/isidhartha/f1-live-broadcaster)](https://github.com/isidhartha/f1-live-broadcaster/discussions)
 python main.py replay --data-file session.json --autoplay
 
 # Bind to all interfaces on a custom port
+
+[![Discussions](https://img.shields.io/github/discussions/isidhartha/f1-live-broadcaster)](https://github.com/isidhartha/f1-live-broadcaster/discussions)
 python main.py replay --data-file session.json --host 0.0.0.0 --port 9000
 
 # Set fast-forward / rewind jump size to 30 seconds
+
+[![Discussions](https://img.shields.io/github/discussions/isidhartha/f1-live-broadcaster)](https://github.com/isidhartha/f1-live-broadcaster/discussions)
 python main.py replay --data-file session.json --seek-seconds 30
 ```
 
