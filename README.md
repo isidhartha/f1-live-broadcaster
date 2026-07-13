@@ -1,5 +1,7 @@
 # F1 Live Broadcaster
 
+[![Discussions](https://img.shields.io/github/discussions/isidhartha/f1-live-broadcaster)](https://github.com/isidhartha/f1-live-broadcaster/discussions)
+
 This tool takes cached F1 telemetry data and replays it over a WebSocket server so any connected client can consume it in real time. The idea came from building the telemetry visualizer — I wanted to separate the data layer from the rendering layer so multiple clients could connect to the same race feed simultaneously without each one having to re-process the FastF1 data.
 
 The broadcaster reads a pre-downloaded session JSON file and walks through it frame by frame, broadcasting to all subscribed clients at the correct pace. You can slow it down, speed it up, fast-forward, rewind, or loop indefinitely. It uses a channel subscription model so clients only receive the streams they care about — just the leaderboard, just weather, or the full per-driver telemetry at 25 FPS.
